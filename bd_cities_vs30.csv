@@ -1,0 +1,9 @@
+city,lat,lon,vs30_m_s,nehrp_site_class
+Dhaka,23.8103,90.4125,241.0,D (Stiff Soil)
+Chattogram,22.3569,91.7832,306.0,D (Stiff Soil)
+Sylhet,24.8949,91.8687,229.0,D (Stiff Soil)
+Rangpur,25.7439,89.2752,226.0,D (Stiff Soil)
+Khulna,22.8456,89.5403,222.0,D (Stiff Soil)
+Rajshahi,24.3745,88.6042,233.0,D (Stiff Soil)
+Barishal,22.701,90.3535,238.0,D (Stiff Soil)
+Cox's Bazar,21.4272,92.0058,388.0,C (Very Dense Soil/Soft Rock)
