@@ -1,0 +1,10 @@
+streamlit
+folium
+streamlit-folium
+pandas
+numpy
+requests
+scikit-learn
+rasterio
+matplotlib
+plotly
